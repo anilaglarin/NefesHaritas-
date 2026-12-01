@@ -9,9 +9,12 @@
 [![Teknoloji](https://img.shields.io/badge/HTML%20%C2%B7%20CSS%20%C2%B7%20JS-s%C4%B1f%C4%B1r%20ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-3b82f6?style=for-the-badge)](#-teknik-yapı)
 [![Lisans](https://img.shields.io/badge/lisans-MIT-0f172a?style=for-the-badge)](LICENSE)
 
-<img src="docs/screenshot.png" alt="Nefes Haritası ekran görüntüsü" width="320">
+<img src="docs/ekran-dilovasi.png" alt="Dilovası ilçe kartı" width="200">
+<img src="docs/ekran-bursa.png" alt="Bursa ilçe kartı" width="200">
+<img src="docs/ekran-canakkale.png" alt="Çanakkale ilçe kartı" width="200">
+<img src="docs/ekran-istanbul.png" alt="İstanbul ilçe kartı" width="200">
 
-### 👉 [Canlı demoyu dene](https://KULLANICI_ADI.github.io/nefes-haritasi/)
+### 👉 [Canlı demoyu dene](https://anilaglarin.github.io/NefesHaritas-/)
 *(Telefondan aç, dokunmatik harita için tasarlandı.)*
 
 </div>
@@ -28,7 +31,7 @@ Yaklaşık üç ay boyunca iklim ve sürdürülebilirlik odağında fikir geliş
 
 Hava kalitesi verileri bir yerde, nüfus ve yaş grupları başka bir yerde duruyor. Yerel yönetimler, araştırmacılar ve ilgili paydaşlar bunları ayrı ayrı görüyor ama **aynı mekânsal zeminde** göremiyor. Nefes Haritası bu iki veriyi tek bir haritada buluşturur ve "hangi ilçede, kimler en çok risk altında?" sorusuna hızlı bir ilk cevap verir.
 
-Fikir ekip çalışmasıyla şekillendi. Ben de bilgisayar mühendisi olarak bu fikri hızlıca tasarlayıp tıklanabilir bir prototipe dönüştürdüm.
+Fikir ekip çalışmasıyla şekillendi. Bu repo, o fikrin tıklanabilir bir prototipe dönüştürülmüş halidir. Ekipte bir bilgisayar mühendisi olarak bu dönüşümü hızlıca üstlendim.
 
 ## ✨ Ne yapar?
 
@@ -71,8 +74,8 @@ Bu repo bir **pilot prototiptir**, bir karar destek ürünü değildir.
 ### Yerelde çalıştırma
 
 ```bash
-git clone https://github.com/KULLANICI_ADI/nefes-haritasi.git
-cd nefes-haritasi
+git clone https://github.com/anilaglarin/NefesHaritas-.git
+cd NefesHaritas-
 # index.html dosyasını tarayıcıda aç. Başka bir şey gerekmez.
 ```
 
@@ -87,10 +90,15 @@ Mobil görünümü masaüstünde denemek için tarayıcı geliştirici araçlar�
 - [ ] Okul ve sağlık kuruluşu gibi hassas noktaların eklenmesi
 - [ ] İngilizce dil desteği
 
-## 👤 Hazırlayan
+## 👥 Ekip ve roller
 
-**Anıl Ağların**, Bilgisayar Mühendisi
-EU Climate Ideathon 2026 Bursa Yerel Finali ekibiyle birlikte.
+Nefes Haritası bir ekip çalışmasının ürünüdür.
+
+| Alan | Kim / Nasıl |
+|---|---|
+| 💡 **Fikir ve çözümün şekillenmesi** | EU Climate Ideathon 2026 Bursa Yerel Finali ekibi, yaklaşık üç aylık ortak çalışma |
+| 🖥️ **Prototip tasarımı ve yazılım geliştirme** | Bilgisayar mühendisi olarak ekibe katkı: arayüz, harita ve veri görselleştirme (Anıl Ağların) |
+| 🧭 **Yönlendirme** | Süreç boyunca yol gösteren mentörler ve jüri üyeleri |
 
 ## 🙏 Teşekkür
 
