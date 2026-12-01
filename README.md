@@ -9,12 +9,18 @@
 [![Teknoloji](https://img.shields.io/badge/HTML%20%C2%B7%20CSS%20%C2%B7%20JS-s%C4%B1f%C4%B1r%20ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-3b82f6?style=for-the-badge)](#-teknik-yapı)
 [![Lisans](https://img.shields.io/badge/lisans-MIT-0f172a?style=for-the-badge)](LICENSE)
 
-<img src="docs/ekran-dilovasi.png" alt="Dilovası ilçe kartı" width="200">
-<img src="docs/ekran-bursa.png" alt="Bursa ilçe kartı" width="200">
-<img src="docs/ekran-canakkale.png" alt="Çanakkale ilçe kartı" width="200">
-<img src="docs/ekran-istanbul.png" alt="İstanbul ilçe kartı" width="200">
+<img src="docs/harita-turkiye.png" alt="Türkiye haritası ve Marmara pilot bölgesi" width="220">
+<img src="docs/harita-marmara.png" alt="Marmara bölgesi istasyon işaretleri" width="220">
+<img src="docs/harita-kocaeli.png" alt="Kocaeli istasyonları: Gebze, Dilovası, Çayırova" width="220">
 
-### 👉 [Canlı demoyu dene](https://anilaglarin.github.io/NefesHaritas-/)
+<img src="docs/ekran-dilovasi.png" alt="Dilovası ilçe kartı" width="165">
+<img src="docs/ekran-bursa.png" alt="Bursa ilçe kartı" width="165">
+<img src="docs/ekran-canakkale.png" alt="Çanakkale ilçe kartı" width="165">
+<img src="docs/ekran-istanbul.png" alt="İstanbul ilçe kartı" width="165">
+
+*Türkiye'den Marmara'ya, oradan Kocaeli'ndeki istasyonlara yakınlaşırsın. İstasyona dokununca ilçe kartı açılır.*
+
+### 👉 [Canlı demoyu dene](https://strong-haupia-8a2b09.netlify.app/)
 *(Telefondan aç, dokunmatik harita için tasarlandı.)*
 
 </div>
@@ -66,10 +72,11 @@ Bu repo bir **pilot prototiptir**, bir karar destek ürünü değildir.
 
 ## 🛠️ Teknik yapı
 
-- Tek dosya: [`index.html`](index.html)
+- Uygulamanın tamamı tek dosyada: [`index.html`](index.html)
 - Saf **HTML + CSS + JavaScript**, derleme adımı ve bağımlılık yok
 - Harita **SVG** ile çizilir, grafikler (çubuk ve halka) CSS ile üretilir
 - Tek dış istek: Google Fonts (Inter yazı tipi)
+- **PWA desteği:** `manifest.webmanifest`, `sw.js` ve `icon-*.png` dosyaları sayesinde telefonda "Ana ekrana ekle" ile uygulama gibi kurulur, bir kez açıldıktan sonra internet olmasa da açılır.
 
 ### Yerelde çalıştırma
 
